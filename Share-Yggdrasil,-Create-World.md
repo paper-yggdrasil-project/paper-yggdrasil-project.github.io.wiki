@@ -18,6 +18,7 @@
 * マクロ／ミクロな視点での各グループ分け
 * プロジェクト単位でのメタデータ共有
 * クラウド上の添付ファイルへのアクセス権限譲渡
+* プラグインの開発・導入の容易さ
 
 ## 推しポイント
 ### 無制限の同期
@@ -44,6 +45,15 @@
 * BibDesk
 * JabRif
 * etc...
+
+### 研究者・論文データベース
+* Web of Science
+* [Springer](http://www.springer.com/de/)
+* [Google Scholar Citations](https://scholar.google.com/intl/ja/scholar/citations.html)
+* [dblp](http://dblp.uni-trier.de/db/)
+* [Microsoft Academic Search](http://academic.research.microsoft.com/)
+* [CiNii](http://ci.nii.ac.jp/)
+* [PubMed](http://www.ncbi.nlm.nih.gov/pubmed)
 
 ### 記事
 * [最強の文献管理ソフトはこれだ！(2010/04/12)](http://www.chem-station.com/blog/2010/04/post-155.html)
